@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I'm so proud of you, honey. I can tell from the haircut "
-    "and the job and the ring you took off."
+    "FYI sweetheart, I told Aunt Margaret you live in a lighthouse "
+    "in 2009. Don't correct her — she sends seagull candles."
 )
 
 
